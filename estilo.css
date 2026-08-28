@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap');
 
 :root {
     --bg: #0c0c0c;
@@ -2221,4 +2221,922 @@ footer strong {
     .info-box {
         padding: 19px 0 !important;
     }
+}/* =========================================
+   BOTÕES DOURADO PREMIUM
+========================================= */
+
+.btn-header,
+.btn-primary,
+.btn-light,
+.btn-contato-whatsapp,
+.btn-whatsapp,
+.whatsapp-contato,
+.btn-contato-whatsapp {
+    background: linear-gradient(
+        135deg,
+        #9b7337 0%,
+        #d4af67 45%,
+        #b8893f 100%
+    ) !important;
+
+    color: #ffffff !important;
+    border: 1px solid #d8b66f !important;
+
+    box-shadow:
+        0 8px 25px rgba(151, 108, 48, 0.22),
+        inset 0 1px 0 rgba(255,255,255,.25) !important;
+
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+/* Efeito ao passar o mouse */
+.btn-header:hover,
+.btn-primary:hover,
+.btn-light:hover,
+.btn-contato-whatsapp:hover,
+.btn-whatsapp:hover,
+.whatsapp-contato:hover {
+    background: linear-gradient(
+        135deg,
+        #b8893f,
+        #e2c27e,
+        #a87a36
+    ) !important;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 30px rgba(151, 108, 48, .32) !important;
+}
+
+/* Botões com apenas contorno */
+.btn-secondary,
+.instagram-contato {
+    background: rgba(255,255,255,.45) !important;
+    border: 1px solid #b8893f !important;
+    color: #8c642e !important;
+    transition: .3s ease;
+}
+
+.btn-secondary:hover,
+.instagram-contato:hover {
+    background: linear-gradient(
+        135deg,
+        #a97b38,
+        #d7b56d
+    ) !important;
+
+    color: white !important;
+
+    box-shadow:
+        0 10px 25px rgba(151,108,48,.22) !important;
+
+    transform: translateY(-2px);
+}
+
+/* Instagram mantém os textos bonitos */
+.instagram-contato strong {
+    color: #33291f !important;
+}
+
+.instagram-contato small {
+    color: #9b7337 !important;
+}
+
+.instagram-contato:hover strong,
+.instagram-contato:hover small {
+    color: white !important;
+}
+
+/* Clique */
+.btn-header:active,
+.btn-primary:active,
+.btn-light:active,
+.btn-contato-whatsapp:active,
+.btn-whatsapp:active,
+.whatsapp-contato:active,
+.instagram-contato:active {
+    transform: scale(.97);
+}/* =========================================
+   TEMA CLARO - BEGE / CHAMPAGNE
+========================================= */
+
+:root {
+    --bg: #f5efe8;
+    --bg2: #eee4d9;
+    --card: #fffaf5;
+
+    --rose: #c5a06a;
+    --rose-light: #dfc58e;
+
+    --white: #2c2723;
+    --text: #514942;
+    --muted: #81766e;
+
+    --border: rgba(140, 110, 70, 0.20);
+}
+
+/* FUNDO GERAL */
+html,
+body {
+    background: #f5efe8 !important;
+    color: #302a26 !important;
+}
+
+/* CABEÇALHO */
+header,
+.header {
+    background: #fffaf5 !important;
+    border-bottom: 1px solid rgba(130, 100, 65, .15) !important;
+}
+
+header a,
+.header a,
+.menu a {
+    color: #3b332d !important;
+}
+
+/* HERO - PRIMEIRA TELA */
+.hero {
+    background:
+        radial-gradient(
+            circle at 20% 40%,
+            rgba(198, 160, 106, .14),
+            transparent 35%
+        ),
+        #f7f1ea !important;
+}
+
+.hero-content {
+    background: transparent !important;
+}
+
+.hero h1,
+.hero-content h1 {
+    color: #29231f !important;
+}
+
+.hero p {
+    color: #6f655d !important;
+}
+
+.hero-tag {
+    color: #a67d45 !important;
+}
+
+/* SOBRE */
+.sobre {
+    background: #eee4d9 !important;
+    color: #302a26 !important;
+}
+
+/* PROCEDIMENTOS */
+.procedimentos {
+    background: #f8f3ed !important;
+}
+
+.procedimentos h2,
+.procedimentos h3 {
+    color: #302a26 !important;
+}
+
+/* CARDS */
+.sobre-card,
+.procedimento-card,
+.procedimento-content,
+.contato-card {
+    background: #fffaf5 !important;
+    color: #302a26 !important;
+
+    border: 1px solid rgba(160, 125, 75, .18) !important;
+
+    box-shadow:
+        0 12px 35px rgba(83, 64, 45, .08) !important;
+}
+
+.sobre-card h3,
+.procedimento-card h3,
+.procedimento-content h3,
+.contato-card h3 {
+    color: #302a26 !important;
+}
+
+.sobre-card p,
+.procedimento-card p,
+.procedimento-content p,
+.contato-card p {
+    color: #756a62 !important;
+}
+
+/* TRANSFORMAÇÕES */
+.transformacoes {
+    background:
+        linear-gradient(
+            135deg,
+            #eee3d7,
+            #f8f2eb
+        ) !important;
+
+    color: #302a26 !important;
+}
+
+.transformacoes h2 {
+    color: #302a26 !important;
+}
+
+.transformacoes p {
+    color: #756a62 !important;
+}
+
+/* CONTATO */
+.contato,
+.contato.contato-novo {
+    background:
+        linear-gradient(
+            135deg,
+            #fffaf5,
+            #eee3d7
+        ) !important;
+
+    color: #302a26 !important;
+}
+
+.contato h2 {
+    color: #302a26 !important;
+}
+
+.contato p {
+    color: #756a62 !important;
+}
+
+/* INFORMAÇÕES DE CONTATO */
+.info-box strong {
+    color: #302a26 !important;
+}
+
+.info-box small {
+    color: #9b7337 !important;
+}
+
+.info-icone {
+    color: #a67d45 !important;
+    border-color: #c5a06a !important;
+    background: #fffaf5 !important;
+}
+
+/* BOTÕES DOURADOS */
+.btn-header,
+.btn-primary,
+.btn-light,
+.btn-contato-whatsapp,
+.btn-whatsapp,
+.whatsapp-contato {
+    background:
+        linear-gradient(
+            135deg,
+            #a77b3e,
+            #d5b36d,
+            #b68a48
+        ) !important;
+
+    color: #ffffff !important;
+
+    border: 1px solid #d7b66f !important;
+
+    box-shadow:
+        0 8px 22px rgba(139, 101, 49, .20) !important;
+
+    transition: .3s ease;
+}
+
+/* BOTÃO AO PASSAR O MOUSE */
+.btn-header:hover,
+.btn-primary:hover,
+.btn-light:hover,
+.btn-contato-whatsapp:hover,
+.btn-whatsapp:hover,
+.whatsapp-contato:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #b88c48,
+            #e3c781,
+            #a97b3c
+        ) !important;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 28px rgba(139, 101, 49, .30) !important;
+}
+
+/* INSTAGRAM */
+.instagram-contato {
+    background: rgba(255, 250, 245, .85) !important;
+
+    border: 1px solid #c5a06a !important;
+
+    color: #342d28 !important;
+}
+
+.instagram-contato strong {
+    color: #342d28 !important;
+}
+
+.instagram-contato small {
+    color: #9b7337 !important;
+}
+
+.instagram-contato:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #b18445,
+            #d6b66e
+        ) !important;
+
+    color: white !important;
+}
+
+/* CTA */
+.cta {
+    background:
+        linear-gradient(
+            135deg,
+            #ead8c7,
+            #d9bc9e
+        ) !important;
+}
+
+.cta h2 {
+    color: #302820 !important;
+}
+
+.cta p {
+    color: #62564c !important;
+}
+
+/* RODAPÉ */
+footer {
+    background: #e8ddd2 !important;
+    color: #746a62 !important;
+
+    border-top:
+        1px solid rgba(120, 90, 55, .15) !important;
+}
+
+footer strong {
+    color: #302a26 !important;
+}
+
+/* ===============================
+   CELULAR
+================================ */
+
+@media (max-width: 650px) {
+
+    body {
+        background: #f5efe8 !important;
+    }
+
+    header,
+    .header {
+        background: #fffaf5 !important;
+    }
+
+    .hero {
+        background:
+            linear-gradient(
+                180deg,
+                #fffaf5,
+                #f1e7dd
+            ) !important;
+    }
+
+    .sobre {
+        background: #eee4d9 !important;
+    }
+
+    .procedimentos {
+        background: #f8f3ed !important;
+    }
+
+    .contato,
+    .contato.contato-novo {
+        background:
+            linear-gradient(
+                180deg,
+                #fffaf5,
+                #eee1d4
+            ) !important;
+    }
+}/* HEADER MAIS INTEGRADO AO TEMA */
+
+.header {
+    background:
+        linear-gradient(
+            90deg,
+            #efe3d6 0%,
+            #f7efe7 45%,
+            #ead8c6 100%
+        ) !important;
+
+    border-bottom: 1px solid rgba(166, 125, 69, .22) !important;
+
+    box-shadow:
+        0 8px 20px rgba(95, 72, 45, .08) !important;
+}
+
+/* MENU */
+
+.menu a {
+    color: #493d34 !important;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #9a6f33 !important;
+}
+
+/* LOGO */
+
+.logo-area img {
+    border-radius: 8px;
+    box-shadow:
+        0 6px 18px rgba(80, 60, 40, .10);
+}
+
+/* BOTÃO DO TOPO */
+
+.btn-header {
+    background:
+        linear-gradient(
+            135deg,
+            #a97d3d,
+            #d5b36c,
+            #b98a45
+        ) !important;
+
+    color: #fff !important;
+
+    border: 1px solid #d7b66e !important;
+
+    box-shadow:
+        0 8px 20px rgba(145, 104, 48, .20) !important;
+}
+
+.btn-header:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #b98b47,
+            #e0c078,
+            #a87936
+        ) !important;
+
+    transform: translateY(-2px);
+}/* PADRONIZAR TODOS OS BOTÕES DOURADOS */
+
+.btn-header,
+.btn-primary,
+.btn-light,
+.btn-whatsapp,
+.whatsapp-contato,
+.btn-contato-whatsapp {
+    background: linear-gradient(
+        135deg,
+        #b58a46 0%,
+        #d8b76d 50%,
+        #b98b45 100%
+    ) !important;
+
+    color: #ffffff !important;
+
+    border: 1px solid #d8b76d !important;
+
+    box-shadow:
+        0 8px 22px rgba(133, 96, 45, .18) !important;
+
+    border-radius: 999px !important;
+}
+
+/* HOVER */
+.btn-header:hover,
+.btn-primary:hover,
+.btn-light:hover,
+.btn-whatsapp:hover,
+.whatsapp-contato:hover,
+.btn-contato-whatsapp:hover {
+    background: linear-gradient(
+        135deg,
+        #c19650,
+        #e2c77f,
+        #ae7c38
+    ) !important;
+
+    transform: translateY(-2px) !important;
+}
+
+/* BOTÃO DE CONTORNO */
+.btn-secondary {
+    background: transparent !important;
+
+    color: #9a6f33 !important;
+
+    border: 1px solid #b98b45 !important;
+
+    box-shadow: none !important;
+}
+
+.btn-secondary:hover {
+    background: #b98b45 !important;
+    color: white !important;
+}/* ===== FORÇAR MESMO DOURADO EM TODOS ===== */
+
+a.btn-header,
+a.btn-primary,
+.btn-header,
+.btn-primary {
+    background: #d1a84f !important;
+    background-image: none !important;
+
+    color: #ffffff !important;
+
+    border: 1px solid #d1a84f !important;
+
+    box-shadow:
+        0 8px 20px rgba(130, 95, 35, 0.18) !important;
+
+    border-radius: 999px !important;
+
+    opacity: 1 !important;
+
+    transition: all 0.3s ease !important;
+}
+
+/* MESMO HOVER NOS DOIS */
+
+a.btn-header:hover,
+a.btn-primary:hover,
+.btn-header:hover,
+.btn-primary:hover {
+    background: #b98b3e !important;
+    background-image: none !important;
+
+    color: #ffffff !important;
+
+    transform: translateY(-2px) !important;
+
+    box-shadow:
+        0 12px 25px rgba(130, 95, 35, 0.28) !important;
+}/* ===== PADRÃO DOS BOTÕES DOURADOS ===== */
+
+.btn-header,
+.btn-primary.btn-dourado {
+    background: linear-gradient(135deg, #c79a45, #e2bd6b) !important;
+    color: #1c1712 !important;
+
+    padding: 16px 32px !important;
+    border-radius: 999px !important;
+    border: none !important;
+
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    min-height: 56px !important;
+    box-sizing: border-box !important;
+
+    box-shadow: 0 8px 22px rgba(153, 111, 39, 0.18) !important;
+    transition: 0.3s ease !important;
+}
+
+.btn-header:hover,
+.btn-primary.btn-dourado:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(153, 111, 39, 0.28) !important;
+}/* BOTÕES DOURADOS IDÊNTICOS */
+
+.header .btn-header,
+.hero .btn-primary.btn-dourado {
+    background: #d8ad4f !important;
+    background-image: none !important;
+
+    color: #201912 !important;
+
+    border: none !important;
+    border-radius: 999px !important;
+
+    font-weight: 600 !important;
+
+    box-shadow:
+        0 8px 20px rgba(145, 105, 40, .18) !important;
+}
+
+.header .btn-header:hover,
+.hero .btn-primary.btn-dourado:hover {
+    background: #c2943e !important;
+    color: #201912 !important;
+
+    transform: translateY(-2px) !important;
+}/* ===== BOTÕES DO HERO IGUAIS ===== */
+
+.hero-buttons {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.hero-buttons .btn-primary,
+.hero-buttons .btn-secondary {
+    background: linear-gradient(135deg, #d6a63f, #e8bd5a) !important;
+    color: #1b1712 !important;
+
+    border: none !important;
+    border-radius: 999px !important;
+
+    padding: 17px 32px !important;
+    min-height: 58px !important;
+    min-width: 275px !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+
+    box-sizing: border-box !important;
+
+    box-shadow: 0 8px 22px rgba(150, 110, 40, 0.18) !important;
+
+    transition: 0.3s ease !important;
+}
+
+/* Efeito ao passar o mouse */
+.hero-buttons .btn-primary:hover,
+.hero-buttons .btn-secondary:hover {
+    background: linear-gradient(135deg, #c79532, #dcae4d) !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 12px 28px rgba(150, 110, 40, 0.28) !important;
+}
+
+/* CELULAR */
+@media (max-width: 650px) {
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .hero-buttons .btn-primary,
+    .hero-buttons .btn-secondary {
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+}/* ===== FUNDO CREME ===== */
+
+body {
+    background: #f6efe5 !important;
+}
+
+/* Seções claras */
+.hero,
+.sobre,
+.procedimentos,
+.transformacoes,
+.contato,
+.cta {
+    background-color: #f6efe5 !important;
+}
+
+/* Parte esquerda do início */
+.hero-content {
+    background: #eee5da !important;
+}
+
+/* Cabeçalho */
+.header {
+    background: #f8f1e8 !important;
+}/* ===== MENU SUPERIOR ===== */
+
+.menu a {
+    color: #6f5427 !important;
+    font-weight: 600;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Quando passar o mouse */
+.menu a:hover {
+    color: #c49332 !important;
+}
+
+/* Linha dourada embaixo */
+.menu a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -7px;
+
+    width: 0;
+    height: 2px;
+
+    background: #d4a84f;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+    width: 70%;
+}/* ===== TÍTULOS MAIS ELEGANTES ===== */
+
+h1,
+h2,
+h3 {
+    color: #4A3828 !important;
+}
+
+/* Título principal */
+.hero h1 {
+    color: #3F3025 !important;
+}
+
+/* Pequenos títulos/destaques */
+.hero-tag,
+.sobre span,
+.procedimentos span,
+.transformacoes span,
+.contato span {
+    color: #B4873E !important;
+}/* ===== TIPOGRAFIA PREMIUM ===== */
+
+body {
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+/* Títulos principais */
+h1,
+h2,
+h3,
+.hero h1,
+.section-title h2,
+.section-intro h2,
+.transformacoes h2,
+.contato h2,
+.cta h2 {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-weight: 600 !important;
+    color: #4A3828 !important;
+}
+
+/* Título principal */
+.hero h1 {
+    font-weight: 600 !important;
+    letter-spacing: -1.5px !important;
+}
+
+/* Títulos dos procedimentos */
+.procedimento-content h3,
+.sobre-card h3 {
+    font-weight: 600 !important;
+}
+
+/* Textos */
+p {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 400;
+}
+
+/* Menu e botões */
+.menu a,
+.btn-header,
+.btn-primary,
+.btn-secondary,
+.contato-botao {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 600 !important;
+}
+
+/* Textinhos dourados */
+.hero-tag,
+.section-title > span,
+.section-intro > span,
+.contato-principal > span {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 600 !important;
+    letter-spacing: 2.5px !important;
+}/* ===== INSTAGRAM IGUAL AO WHATSAPP ===== */
+
+.contato-botao.instagram,
+.contato-botao.instagram:link,
+.contato-botao.instagram:visited {
+    background: linear-gradient(135deg, #d6a63f, #e8bd5a) !important;
+    color: #1b1712 !important;
+
+    border: none !important;
+    border-radius: 999px !important;
+
+    box-shadow: 0 8px 22px rgba(150, 110, 40, 0.18) !important;
+
+    transition: all 0.3s ease !important;
+}
+
+/* Textos dentro do botão */
+.contato-botao.instagram span,
+.contato-botao.instagram strong,
+.contato-botao.instagram small,
+.contato-botao.instagram p {
+    color: #1b1712 !important;
+}
+
+/* Hover */
+.contato-botao.instagram:hover {
+    background: linear-gradient(135deg, #c79532, #dcae4d) !important;
+    transform: translateY(-3px) !important;
+
+    box-shadow: 0 12px 28px rgba(150, 110, 40, 0.28) !important;
+}/* ===== FORÇAR INSTAGRAM IGUAL AO WHATSAPP ===== */
+
+.contato-botoes a:nth-child(2) {
+    background: linear-gradient(135deg, #d6a63f, #e8bd5a) !important;
+    border: none !important;
+    border-radius: 999px !important;
+    color: #1b1712 !important;
+
+    box-shadow: 0 8px 22px rgba(150, 110, 40, 0.18) !important;
+
+    transition: all 0.3s ease !important;
+}
+
+/* Força todos os textos e ícones */
+.contato-botoes a:nth-child(2) * {
+    color: #1b1712 !important;
+}
+
+/* Efeito ao passar o mouse */
+.contato-botoes a:nth-child(2):hover {
+    background: linear-gradient(135deg, #c79532, #dcae4d) !important;
+    transform: translateY(-3px) !important;
+
+    box-shadow: 0 12px 28px rgba(150, 110, 40, 0.28) !important;
+}/* ===== INSTAGRAM IGUAL AO WHATSAPP ===== */
+
+.instagram-contato {
+    background: linear-gradient(135deg, #d6a63f, #e8bd5a) !important;
+    border: none !important;
+    border-radius: 999px !important;
+    color: #1b1712 !important;
+
+    box-shadow: 0 8px 22px rgba(150, 110, 40, 0.18) !important;
+    transition: all 0.3s ease !important;
+}
+
+/* Ícone, título e @ */
+.instagram-contato span,
+.instagram-contato strong,
+.instagram-contato small,
+.instagram-contato b {
+    color: #1b1712 !important;
+}
+
+/* Quando passar o mouse */
+.instagram-contato:hover {
+    background: linear-gradient(135deg, #c79532, #dcae4d) !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 12px 28px rgba(150, 110, 40, 0.28) !important;
+}/* INSTAGRAM COM A MESMA COR DO WHATSAPP */
+
+.instagram-contato {
+    background: #cfa552 !important;
+    background-image: none !important;
+
+    border: none !important;
+    border-radius: 999px !important;
+
+    color: white !important;
+
+    box-shadow: none !important;
+}
+
+/* Textos e ícones */
+.instagram-contato span,
+.instagram-contato strong,
+.instagram-contato small,
+.instagram-contato b {
+    color: white !important;
+}
+
+/* Quando passar o mouse */
+.instagram-contato:hover {
+    background: #bd9140 !important;
+    background-image: none !important;
+    transform: translateY(-2px);
 }
