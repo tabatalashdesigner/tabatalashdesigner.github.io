@@ -1,0 +1,2224 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --bg: #0c0c0c;
+    --bg2: #121110;
+    --card: #181715;
+    --card2: #201d1a;
+    --rose: #d6947e;
+    --rose-light: #e7ad98;
+    --white: #f7f3ef;
+    --text: #d4cfca;
+    --muted: #9b9691;
+    --border: rgba(214, 148, 126, 0.20);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background:
+        radial-gradient(circle at 70% 10%, rgba(214,148,126,.08), transparent 30%),
+        var(--bg);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    height: 92px;
+    width: 100%;
+    padding: 0 4.5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(8,8,8,.93);
+    backdrop-filter: blur(16px);
+
+    border-bottom: 1px solid rgba(255,255,255,.05);
+}
+
+.logo-area {
+    width: 120px;
+}
+
+.logo-area img {
+    max-height: 72px;
+    object-fit: contain;
+    filter: brightness(.95);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.menu a {
+    font-size: 14px;
+    color: #dedad6;
+    position: relative;
+    transition: .3s;
+}
+
+.menu a:hover {
+    color: var(--rose-light);
+}
+
+.menu a::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+
+    width: 0;
+    height: 1px;
+
+    background: var(--rose);
+    transition: .3s;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+.btn-header {
+    padding: 14px 25px;
+
+    border-radius: 999px;
+
+    background: linear-gradient(135deg, #d7947e, #bc7866);
+
+    color: white;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    box-shadow: 0 8px 30px rgba(214,148,126,.15);
+
+    transition: .3s;
+}
+
+.btn-header:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 35px rgba(214,148,126,.25);
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: calc(100vh - 92px);
+
+    display: grid;
+    grid-template-columns: .92fr 1.08fr;
+
+    align-items: stretch;
+
+    padding: 0;
+
+    background:
+        radial-gradient(circle at 25% 50%, rgba(214,148,126,.07), transparent 35%),
+        #0d0d0c;
+}
+
+.hero-content {
+    padding: 95px 4% 80px 6%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    position: relative;
+    z-index: 3;
+    overflow: hidden;
+}.hero-content::before {
+    content: "";
+    position: absolute;
+
+    width: 620px;
+    height: 620px;
+
+    left: -90px;
+    top: 20px;
+
+    background-image: url("imagens/logo1.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    opacity: 0.10;
+    filter: grayscale(100%);
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+.hero-tag {
+    color: var(--rose);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    letter-spacing: 2.4px;
+
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(60px, 6.4vw, 105px);
+    font-weight: 500;
+
+    line-height: .94;
+    letter-spacing: -3px;
+
+    max-width: 720px;
+
+    margin-bottom: 34px;
+}
+
+.hero h1::after {
+    content: "";
+    display: block;
+
+    width: 38px;
+    height: 2px;
+
+    background: var(--rose);
+
+    margin-top: 28px;
+}
+
+.hero p {
+    color: #c5c0bb;
+
+    max-width: 600px;
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-light,
+.btn-whatsapp {
+    min-height: 54px;
+
+    padding: 0 27px;
+
+    border-radius: 999px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--rose-light), #bd7865);
+    color: #111;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(214,148,126,.22);
+}
+
+.btn-secondary {
+    border: 1px solid var(--rose);
+    color: var(--rose-light);
+}
+
+.btn-secondary:hover {
+    background: var(--rose);
+    color: #111;
+}
+
+/* FOTO PRINCIPAL */
+
+.hero-image {
+    min-height: 680px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-image::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: 1;
+
+    background:
+        linear-gradient(
+            90deg,
+            #0d0d0c 0%,
+            rgba(13,13,12,.65) 9%,
+            rgba(13,13,12,.05) 35%,
+            transparent 100%
+        );
+}
+
+.hero-image > img {
+    width: 100%;
+    height: 100%;
+
+    min-height: 680px;
+
+    object-fit: cover;
+
+    /* SEM BORDA DE JANELA */
+    border-radius: 0;
+
+    filter: brightness(.83) contrast(1.05);
+}
+
+.hero-detail {
+    position: absolute;
+
+    z-index: 4;
+
+    left: 35px;
+    bottom: 50px;
+
+    padding: 20px 25px;
+
+    background: rgba(14,14,13,.92);
+
+    border: 1px solid rgba(214,148,126,.25);
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 15px 45px rgba(0,0,0,.35);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-detail span {
+    color: #bbb5af;
+    font-size: 12px;
+}
+
+.hero-detail strong {
+    margin-top: 3px;
+
+    font-family: 'Playfair Display', serif;
+
+    color: var(--rose-light);
+
+    font-size: 22px;
+}
+
+/* ================= TÍTULOS ================= */
+
+.section-intro > span,
+.section-title > span,
+.transformacoes-text > span,
+.contato-info > span,
+.cta > span {
+    display: inline-block;
+
+    color: var(--rose);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 2.4px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 18px;
+}
+
+.section-intro h2,
+.section-title h2,
+.transformacoes h2,
+.contato h2,
+.cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+/* ================= SOBRE ================= */
+
+.sobre {
+    padding: 110px 5%;
+
+    background:
+        radial-gradient(circle at 80% 20%, rgba(214,148,126,.06), transparent 30%),
+        #11100f;
+}
+
+.section-intro {
+    max-width: 800px;
+}
+
+.section-intro h2 {
+    font-size: clamp(42px,5vw,70px);
+    line-height: 1.05;
+
+    margin-bottom: 20px;
+}
+
+.section-intro p {
+    max-width: 680px;
+
+    color: var(--muted);
+
+    line-height: 1.8;
+
+    font-size: 16px;
+}
+
+/* CARDS */
+
+.sobre-grid {
+    margin-top: 60px;
+
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 15px;
+}
+
+.sobre-card {
+    position: relative;
+
+    min-height: 260px;
+
+    padding: 38px 32px;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,.035),
+            rgba(214,148,126,.035)
+        );
+
+    border: 1px solid var(--border);
+
+    overflow: hidden;
+
+    transition: .35s;
+}
+
+.sobre-card:hover {
+    transform: translateY(-6px);
+
+    border-color: rgba(214,148,126,.45);
+
+    box-shadow: 0 20px 50px rgba(0,0,0,.3);
+}
+
+.sobre-card > span {
+    position: absolute;
+
+    right: 25px;
+    top: 25px;
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 55px;
+
+    color: rgba(214,148,126,.17);
+}
+
+.sobre-card h3 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: 27px;
+
+    margin: 65px 0 14px;
+}
+
+.sobre-card p {
+    color: var(--muted);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+/* ================= PROCEDIMENTOS ================= */
+
+.procedimentos {
+    padding: 115px 5%;
+
+    background: var(--bg);
+}
+
+.section-title {
+    max-width: 850px;
+
+    margin-bottom: 55px;
+}
+
+.section-title h2 {
+    font-size: clamp(42px,5vw,70px);
+
+    line-height: 1.05;
+}
+
+.procedimentos-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 20px;
+}
+
+.procedimento-card {
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    background: var(--card);
+
+    border: 1px solid rgba(255,255,255,.06);
+
+    transition: .4s;
+}
+
+.procedimento-card:hover {
+    transform: translateY(-7px);
+
+    border-color: rgba(214,148,126,.4);
+
+    box-shadow: 0 25px 55px rgba(0,0,0,.35);
+}
+
+.procedimento-img {
+    height: 370px;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+.procedimento-img::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            transparent 55%,
+            rgba(0,0,0,.55)
+        );
+
+    pointer-events: none;
+}
+
+.procedimento-img img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: .55s;
+}
+
+.procedimento-card:hover img {
+    transform: scale(1.06);
+}
+
+.procedimento-content {
+    padding: 25px;
+}
+
+.procedimento-content > span {
+    color: var(--rose);
+
+    font-size: 10px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1.8px;
+}
+
+.procedimento-content h3 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: 29px;
+
+    margin: 8px 0 12px;
+}
+
+.procedimento-content p {
+    color: var(--muted);
+
+    font-size: 14px;
+
+    line-height: 1.65;
+}
+
+/* ================= TRANSFORMAÇÕES ================= */
+
+.transformacoes {
+    padding: 120px 5%;
+
+    display: grid;
+
+    grid-template-columns: .8fr 1.2fr;
+
+    align-items: center;
+
+    gap: 80px;
+
+    background:
+        radial-gradient(circle at 70% 40%, rgba(214,148,126,.09), transparent 35%),
+        #11100f;
+}
+
+.transformacoes-text {
+    max-width: 550px;
+}
+
+.transformacoes h2 {
+    font-size: clamp(45px,5vw,72px);
+
+    line-height: 1.03;
+
+    margin-bottom: 25px;
+}
+
+.transformacoes-text p {
+    color: var(--muted);
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+.transformacoes-collage {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+}
+
+.transformacoes-collage img {
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 16px;
+
+    filter: brightness(.85);
+
+    border: 1px solid rgba(214,148,126,.15);
+}
+
+.transformacoes-collage img:first-child {
+    height: 615px;
+
+    grid-row: span 2;
+}
+
+/* ================= CTA ================= */
+
+.cta {
+    margin: 100px 5%;
+
+    padding: 95px 8%;
+
+    text-align: center;
+
+    border-radius: 25px;
+
+    background:
+        radial-gradient(circle at center, rgba(214,148,126,.17), transparent 55%),
+        #171412;
+
+    border: 1px solid rgba(214,148,126,.25);
+}
+
+.cta h2 {
+    max-width: 900px;
+
+    margin: 0 auto 18px;
+
+    font-size: clamp(42px,5vw,70px);
+
+    line-height: 1.05;
+}
+
+.cta p {
+    color: var(--muted);
+
+    margin-bottom: 30px;
+}
+
+.btn-light {
+    background: var(--rose);
+
+    color: #111;
+}
+
+.btn-light:hover {
+    transform: translateY(-3px);
+}
+
+/* ================= CONTATO ================= */
+
+.contato {
+    padding: 40px 5% 120px;
+
+    display: grid;
+
+    grid-template-columns: 1fr .8fr;
+
+    align-items: center;
+
+    gap: 80px;
+}
+
+.contato-info {
+    max-width: 600px;
+}
+
+.contato h2 {
+    font-size: clamp(42px,5vw,68px);
+
+    line-height: 1.05;
+
+    margin-bottom: 20px;
+}
+
+.contato-info > p {
+    color: var(--muted);
+
+    line-height: 1.8;
+
+    margin-bottom: 35px;
+}
+
+.contato-item {
+    padding: 20px 0;
+
+    border-bottom: 1px solid rgba(255,255,255,.08);
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.contato-item small {
+    color: var(--rose);
+}
+
+.contato-item strong {
+    color: var(--white);
+}
+
+.contato-card {
+    padding: 48px;
+
+    border-radius: 24px;
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    box-shadow: 0 25px 60px rgba(0,0,0,.3);
+}
+
+.contato-card h3 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: 37px;
+
+    margin-bottom: 17px;
+}
+
+.contato-card p {
+    color: var(--muted);
+
+    line-height: 1.7;
+
+    margin-bottom: 27px;
+}
+
+.btn-whatsapp {
+    width: 100%;
+
+    background: linear-gradient(135deg,var(--rose-light),#bd7865);
+
+    color: #111;
+}
+
+.btn-whatsapp:hover {
+    transform: translateY(-3px);
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    padding: 45px 5%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    background: #080808;
+
+    border-top: 1px solid rgba(255,255,255,.06);
+
+    color: var(--muted);
+}
+
+footer strong {
+    display: block;
+
+    color: var(--white);
+
+    margin-bottom: 7px;
+}
+
+/* ================= ANIMAÇÕES ================= */
+
+.reveal {
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+/* ================= TABLET ================= */
+
+@media(max-width:1050px) {
+
+    .menu {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        padding: 80px 6%;
+    }
+
+    .hero-image {
+        min-height: 600px;
+    }
+
+    .hero-image > img {
+        min-height: 600px;
+    }
+
+    .hero-image::before {
+        background:
+            linear-gradient(
+                180deg,
+                #0d0d0c 0%,
+                transparent 25%
+            );
+    }
+
+    .sobre-grid,
+    .procedimentos-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .transformacoes,
+    .contato {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================= CELULAR ================= */
+
+@media(max-width:650px) {
+
+    .header {
+        height: 72px;
+
+        padding: 0 5%;
+    }
+
+    .logo-area {
+        width: 85px;
+    }
+
+    .btn-header {
+        padding: 11px 16px;
+
+        font-size: 11px;
+    }
+
+    .hero-content {
+        padding: 65px 5% 55px;
+    }
+
+    .hero h1 {
+        font-size: 53px;
+
+        letter-spacing: -2px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+    }
+
+    .hero-image,
+    .hero-image > img {
+        min-height: 480px;
+        height: 480px;
+    }
+
+    .hero-detail {
+        left: 18px;
+        bottom: 18px;
+    }
+
+    .sobre,
+    .procedimentos,
+    .transformacoes,
+    .contato {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .sobre-grid,
+    .procedimentos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .procedimento-img {
+        height: 400px;
+    }
+
+    .transformacoes {
+        gap: 45px;
+    }
+
+    .transformacoes-collage {
+        grid-template-columns: 1fr;
+    }
+
+    .transformacoes-collage img,
+    .transformacoes-collage img:first-child {
+        height: 420px;
+
+        grid-row: auto;
+    }
+
+    .cta {
+        margin: 70px 5%;
+
+        padding: 65px 22px;
+    }
+
+    .contato-card {
+        padding: 32px 23px;
+    }
+
+    footer {
+        flex-direction: column;
+
+        padding: 40px 5%;
+    }
+}
+
+.btn-contato-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: fit-content;
+    margin-top: 10px;
+    padding: 13px 24px;
+
+    background: linear-gradient(135deg, var(--rose-light), #bd7865);
+    color: #111;
+
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.btn-contato-whatsapp:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(214,148,126,.25);
+}
+.btn-instagram {
+    width: 100%;
+    max-width: 440px;
+    margin-top: 10px;
+    padding: 15px 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    border: 1px solid var(--rose);
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(214, 148, 126, .08),
+            rgba(255, 255, 255, .015)
+        );
+
+    transition: .3s;
+}
+
+.instagram-icon {
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(214,148,126,.45);
+    border-radius: 50%;
+
+    color: var(--rose-light);
+
+    font-size: 30px;
+}
+
+.instagram-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+
+    flex: 1;
+}
+
+.instagram-text strong {
+    font-size: 15px;
+    color: var(--white);
+}
+
+.instagram-text small {
+    font-size: 14px;
+    color: var(--rose-light);
+}
+
+.instagram-arrow {
+    color: var(--rose-light);
+    font-size: 32px;
+    font-weight: 300;
+
+    transition: .3s;
+}
+
+.btn-instagram:hover {
+    transform: translateY(-3px);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(214,148,126,.17),
+            rgba(214,148,126,.04)
+        );
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,.35),
+        0 0 20px rgba(214,148,126,.08);
+}
+
+.btn-instagram:hover .instagram-arrow {
+    transform: translateX(5px);
+}
+
+<!-- CONTATO -->
+<section class="contato contato-novo" id="contato">
+
+    <div class="contato-principal">
+        <span>Entre em contato</span>
+
+        <h2>Vamos agendar seu horário?</h2>
+
+        <p>
+            Fale pelo WhatsApp ou Instagram para tirar dúvidas,
+            consultar horários e agendar seu atendimento.
+        </p>
+
+        <a
+            href="https://wa.me/5541988300932?text=Olá%2C%20Tabata!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20um%20horário."
+            target="_blank"
+            class="contato-botao whatsapp-contato"
+        >
+            <span>◉</span>
+            <strong>Chamar no WhatsApp</strong>
+            <b>›</b>
+        </a>
+
+        <a
+            href="https://www.instagram.com/Tatahelenn/"
+            target="_blank"
+            class="contato-botao instagram-contato"
+        >
+            <span>◎</span>
+
+            <div>
+                <strong>Siga no Instagram</strong>
+                <small>@Tatahelenn</small>
+            </div>
+
+            <b>›</b>
+        </a>
+    </div>
+
+    <div class="contato-dados">
+
+        <div class="info-box">
+            <div class="info-icone">⌖</div>
+
+            <div>
+                <small>ENDEREÇO</small>
+
+                <strong>
+                    Rua Reinaldo Jacob von Muhlen, 388<br>
+                    Santa Cândida
+                </strong>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Rua+Reinaldo+Jacob+von+Mühlen+388+Santa+Cândida"
+                    target="_blank"
+                    class="mapa-link"
+                >
+                    Ver localização ↗
+                </a>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <div class="info-icone">◷</div>
+
+            <div>
+                <small>HORÁRIO DE ATENDIMENTO</small>
+                <strong>Das 7:00 às 19:00</strong>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="contato-extra">
+
+        <div class="info-box">
+            <div class="info-icone">✉</div>
+
+            <div>
+                <small>E-MAIL</small>
+
+                <a href="mailto:Tabatalima2004@gmail.com">
+                    <strong>Tabatalima2004@gmail.com</strong>
+                </a>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <div class="info-icone">♡</div>
+
+            <div>
+                <small>ATENDIMENTO</small>
+                <strong>
+                    Atendimento personalizado, com carinho e dedicação.
+                </strong>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+/* =========================================
+   CONTATO PREMIUM - VERSÃO DEFINITIVA
+========================================= */
+
+.contato.contato-novo {
+    width: calc(100% - 8%) !important;
+    max-width: 1450px !important;
+
+    margin: 70px auto 100px !important;
+    padding: 55px 60px !important;
+
+    display: grid !important;
+    grid-template-columns: 1.05fr 1fr .9fr !important;
+    gap: 50px !important;
+
+    align-items: start !important;
+
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(214,148,126,.10),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #171513 0%,
+            #100f0e 55%,
+            #161311 100%
+        ) !important;
+
+    border: 1px solid rgba(214,148,126,.28) !important;
+
+    border-radius: 32px !important;
+
+    box-shadow:
+        0 35px 90px rgba(0,0,0,.50),
+        inset 0 1px 0 rgba(255,255,255,.025) !important;
+}
+
+
+/* ==========================
+   BLOCO ESQUERDO
+========================== */
+
+.contato-principal {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.contato-principal > span {
+    color: var(--rose) !important;
+
+    font-size: 12px !important;
+    font-weight: 600 !important;
+
+    letter-spacing: 2.2px !important;
+    text-transform: uppercase !important;
+
+    margin-bottom: 14px !important;
+}
+
+.contato-principal h2 {
+    font-family: 'Playfair Display', serif !important;
+
+    font-size: clamp(42px, 4vw, 62px) !important;
+    line-height: 1.02 !important;
+
+    color: #f8f4f0 !important;
+
+    margin: 0 0 22px !important;
+}
+
+.contato-principal h2::after {
+    content: "";
+
+    display: block;
+
+    width: 42px;
+    height: 2px;
+
+    background: var(--rose);
+
+    margin-top: 20px;
+}
+
+.contato-principal > p {
+    max-width: 500px !important;
+
+    color: #a9a39d !important;
+
+    font-size: 15px !important;
+    line-height: 1.75 !important;
+
+    margin-bottom: 25px !important;
+}
+
+
+/* ==========================
+   BOTÕES
+========================== */
+
+.contato-botao {
+    width: 100% !important;
+    max-width: 450px !important;
+
+    min-height: 64px !important;
+
+    padding: 11px 22px !important;
+    margin: 8px 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+
+    gap: 15px !important;
+
+    border-radius: 18px !important;
+
+    font-size: 14px !important;
+
+    transition: .30s ease !important;
+}
+
+.whatsapp-contato {
+    background:
+        linear-gradient(
+            135deg,
+            #e5a18b,
+            #c97965
+        ) !important;
+
+    color: #111 !important;
+
+    border: none !important;
+
+    box-shadow:
+        0 10px 30px rgba(214,148,126,.15) !important;
+}
+
+.instagram-contato {
+    background:
+        linear-gradient(
+            135deg,
+            rgba(214,148,126,.08),
+            rgba(255,255,255,.015)
+        ) !important;
+
+    color: white !important;
+
+    border: 1px solid rgba(214,148,126,.70) !important;
+}
+
+.contato-botao > span {
+    width: 42px !important;
+    height: 42px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex-shrink: 0 !important;
+
+    border-radius: 50% !important;
+
+    background: rgba(0,0,0,.12) !important;
+
+    font-size: 23px !important;
+}
+
+.contato-botao strong {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+}
+
+.contato-botao > div {
+    display: flex !important;
+    flex-direction: column !important;
+
+    flex: 1 !important;
+}
+
+.contato-botao small {
+    margin-top: 3px !important;
+
+    color: var(--rose-light) !important;
+
+    font-size: 13px !important;
+}
+
+.contato-botao b {
+    margin-left: auto !important;
+
+    font-size: 28px !important;
+    font-weight: 300 !important;
+}
+
+.contato-botao:hover {
+    transform: translateY(-4px) !important;
+
+    box-shadow:
+        0 15px 40px rgba(214,148,126,.18) !important;
+}
+
+.instagram-contato:hover {
+    background:
+        linear-gradient(
+            135deg,
+            rgba(214,148,126,.16),
+            rgba(214,148,126,.04)
+        ) !important;
+}
+
+
+/* ==========================
+   COLUNAS DE INFORMAÇÃO
+========================== */
+
+.contato-dados,
+.contato-extra {
+    display: flex !important;
+    flex-direction: column !important;
+
+    height: 100% !important;
+}
+
+.contato-dados {
+    padding-left: 10px !important;
+}
+
+.contato-extra {
+    padding-left: 10px !important;
+}
+
+
+/* ==========================
+   CARDS INTERNOS
+========================== */
+
+.info-box {
+    display: flex !important;
+    align-items: flex-start !important;
+
+    gap: 16px !important;
+
+    padding: 25px 0 !important;
+
+    border-bottom:
+        1px solid rgba(255,255,255,.075) !important;
+}
+
+.info-box:first-child {
+    padding-top: 5px !important;
+}
+
+.info-icone {
+    width: 50px !important;
+    height: 50px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex-shrink: 0 !important;
+
+    border-radius: 50% !important;
+
+    border:
+        1px solid rgba(214,148,126,.60) !important;
+
+    color: var(--rose-light) !important;
+
+    background:
+        rgba(214,148,126,.04) !important;
+
+    font-size: 21px !important;
+}
+
+.info-box > div:last-child {
+    display: flex !important;
+    flex-direction: column !important;
+
+    gap: 7px !important;
+}
+
+.info-box small {
+    color: var(--rose) !important;
+
+    font-size: 11px !important;
+    font-weight: 700 !important;
+
+    letter-spacing: 1.5px !important;
+}
+
+.info-box strong {
+    display: block !important;
+
+    color: #f2eeea !important;
+
+    font-size: 14px !important;
+    font-weight: 500 !important;
+
+    line-height: 1.65 !important;
+}
+
+.info-box a strong {
+    transition: .25s !important;
+}
+
+.info-box a:hover strong {
+    color: var(--rose-light) !important;
+}
+
+
+/* ==========================
+   LOCALIZAÇÃO
+========================== */
+
+.mapa-link {
+    width: fit-content !important;
+
+    margin-top: 8px !important;
+
+    padding: 9px 16px !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+
+    border-radius: 999px !important;
+
+    border:
+        1px solid rgba(214,148,126,.45) !important;
+
+    color: #eee7e2 !important;
+
+    background:
+        rgba(214,148,126,.035) !important;
+
+    font-size: 12px !important;
+
+    transition: .3s !important;
+}
+
+.mapa-link:hover {
+    background:
+        rgba(214,148,126,.12) !important;
+
+    color: var(--rose-light) !important;
+
+    border-color: var(--rose) !important;
+}
+
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 1050px) {
+
+    .contato.contato-novo {
+        grid-template-columns:
+            1fr 1fr !important;
+    }
+
+    .contato-principal {
+        grid-column:
+            1 / -1 !important;
+    }
+
+    .contato-botao {
+        max-width: 520px !important;
+    }
+}
+
+
+/* ==========================
+   CELULAR
+========================== */
+
+@media (max-width: 650px) {
+
+    .contato.contato-novo {
+        width: 90% !important;
+
+        margin:
+            50px auto 70px !important;
+
+        padding:
+            35px 22px !important;
+
+        grid-template-columns:
+            1fr !important;
+
+        gap: 10px !important;
+
+        border-radius:
+            24px !important;
+    }
+
+    .contato-principal {
+        grid-column: auto !important;
+    }
+
+    .contato-principal h2 {
+        font-size: 43px !important;
+    }
+
+    .contato-dados,
+    .contato-extra {
+        padding-left: 0 !important;
+    }
+
+    .contato-botao {
+        max-width: 100% !important;
+    }
+}/* ==================================================
+   VERSÃO MOBILE PREMIUM
+   ================================================== */
+
+@media (max-width: 650px) {
+
+    /* GERAL */
+
+    body {
+        overflow-x: hidden;
+    }
+
+    section {
+        scroll-margin-top: 75px;
+    }
+
+
+    /* ================= HEADER ================= */
+
+    .header {
+        height: 72px;
+        padding: 0 18px;
+
+        position: sticky;
+        top: 0;
+
+        background: rgba(7, 7, 7, .96);
+        backdrop-filter: blur(15px);
+    }
+
+    .logo-area {
+        width: 75px;
+    }
+
+    .logo-area img {
+        max-height: 58px;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .btn-header {
+        padding: 11px 17px;
+
+        font-size: 11px;
+
+        border-radius: 999px;
+    }
+
+
+    /* ================= CAPA ================= */
+
+    .hero {
+        min-height: auto;
+
+        display: flex;
+        flex-direction: column;
+
+        background: #0d0d0c;
+    }
+
+    .hero-content {
+        min-height: 500px;
+
+        padding: 65px 22px 50px;
+
+        justify-content: center;
+
+        text-align: left;
+    }
+
+    /* LOGO GRANDE NO FUNDO */
+
+    .hero-content::before {
+        width: 430px;
+        height: 430px;
+
+        left: -115px;
+        top: 15px;
+
+        opacity: .08;
+    }
+
+    .hero-tag {
+        margin-bottom: 18px;
+
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero h1 {
+        max-width: 360px;
+
+        font-size: 53px;
+        line-height: .97;
+
+        letter-spacing: -2px;
+
+        margin-bottom: 25px;
+    }
+
+    .hero h1::after {
+        margin-top: 20px;
+    }
+
+    .hero p {
+        max-width: 350px;
+
+        font-size: 14px;
+        line-height: 1.65;
+
+        margin-bottom: 28px;
+    }
+
+    .hero-buttons {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+
+        min-height: 52px;
+    }
+
+
+    /* FOTO DO OLHO */
+
+    .hero-image {
+        width: 100%;
+        height: 470px;
+        min-height: 470px;
+
+        position: relative;
+    }
+
+    .hero-image > img {
+        width: 100%;
+        height: 470px;
+        min-height: 470px;
+
+        object-fit: cover;
+        object-position: center;
+
+        border-radius: 0;
+    }
+
+    .hero-image::before {
+        background:
+            linear-gradient(
+                180deg,
+                #0d0d0c 0%,
+                rgba(13,13,12,.35) 12%,
+                transparent 35%
+            );
+    }
+
+    .hero-detail {
+        left: 18px;
+        right: 18px;
+        bottom: 18px;
+
+        padding: 15px 18px;
+
+        border-radius: 16px;
+    }
+
+
+    /* ================= SOBRE ================= */
+
+    .sobre {
+        padding: 75px 20px;
+    }
+
+    .section-intro h2 {
+        font-size: 43px;
+        line-height: 1.04;
+    }
+
+    .section-intro p {
+        font-size: 14px;
+    }
+
+    .sobre-grid {
+        margin-top: 35px;
+
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+    }
+
+    .sobre-card {
+        min-height: auto;
+
+        padding: 27px 23px;
+
+        border-radius: 18px;
+    }
+
+    .sobre-card h3 {
+        margin-top: 38px;
+
+        font-size: 25px;
+    }
+
+
+    /* ================= PROCEDIMENTOS ================= */
+
+    .procedimentos {
+        padding: 75px 20px;
+    }
+
+    .section-title {
+        margin-bottom: 35px;
+    }
+
+    .section-title h2 {
+        font-size: 43px;
+    }
+
+    .procedimentos-grid {
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+    .procedimento-card {
+        border-radius: 20px;
+    }
+
+    .procedimento-img {
+        height: 360px;
+    }
+
+    .procedimento-content {
+        padding: 22px;
+    }
+
+    .procedimento-content h3 {
+        font-size: 27px;
+    }
+
+
+    /* ================= TRANSFORMAÇÕES ================= */
+
+    .transformacoes {
+        padding: 75px 20px;
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+    .transformacoes h2 {
+        font-size: 43px;
+    }
+
+    .transformacoes-text p {
+        font-size: 14px;
+    }
+
+    .transformacoes-collage {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 8px;
+    }
+
+    .transformacoes-collage img,
+    .transformacoes-collage img:first-child {
+        width: 100%;
+        height: 240px;
+
+        grid-row: auto;
+
+        object-fit: cover;
+
+        border-radius: 13px;
+    }
+
+    .transformacoes-collage img:first-child {
+        grid-column: 1 / -1;
+
+        height: 390px;
+    }
+
+
+    /* ================= CTA ================= */
+
+    .cta {
+        margin: 55px 18px;
+
+        padding: 55px 22px;
+
+        border-radius: 24px;
+    }
+
+    .cta h2 {
+        font-size: 42px;
+        line-height: 1.03;
+    }
+
+    .cta p {
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .btn-light {
+        width: 100%;
+    }
+
+
+    /* ================= CONTATO ================= */
+
+    .contato.contato-novo {
+        width: calc(100% - 36px) !important;
+
+        margin: 55px auto 65px !important;
+
+        padding: 35px 20px 25px !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        gap: 10px !important;
+
+        border-radius: 25px !important;
+    }
+
+    .contato-principal {
+        width: 100% !important;
+    }
+
+    .contato-principal > span {
+        font-size: 10px !important;
+    }
+
+    .contato-principal h2 {
+        max-width: 310px;
+
+        font-size: 43px !important;
+        line-height: 1.02 !important;
+
+        margin-top: 12px !important;
+    }
+
+    .contato-principal > p {
+        font-size: 14px !important;
+        line-height: 1.65 !important;
+    }
+
+
+    /* BOTÕES CONTATO */
+
+    .contato-botao {
+        width: 100% !important;
+        max-width: none !important;
+
+        min-height: 62px !important;
+
+        border-radius: 17px !important;
+    }
+
+    .whatsapp-contato {
+        margin-top: 5px !important;
+    }
+
+    .instagram-contato {
+        margin-bottom: 20px !important;
+    }
+
+
+    /* ENDEREÇO / HORÁRIO / EMAIL */
+
+    .contato-dados,
+    .contato-extra {
+        width: 100% !important;
+
+        padding: 0 !important;
+    }
+
+    .info-box {
+        width: 100% !important;
+
+        padding: 21px 0 !important;
+
+        gap: 14px !important;
+    }
+
+    .info-icone {
+        width: 45px !important;
+        height: 45px !important;
+
+        font-size: 19px !important;
+    }
+
+    .info-box strong {
+        font-size: 13px !important;
+
+        word-break: break-word;
+    }
+
+    .info-box small {
+        font-size: 10px !important;
+    }
+
+    .mapa-link {
+        padding: 9px 14px !important;
+    }
+
+
+    /* ================= FOOTER ================= */
+
+    footer {
+        padding: 35px 20px;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 25px;
+
+        text-align: center;
+    }
+
+    footer strong {
+        font-size: 14px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+}/* AJUSTE FINAL DA CAPA NO CELULAR */
+@media (max-width: 650px) {
+
+    .hero-content {
+        min-height: 440px !important;
+        padding: 55px 22px 42px !important;
+    }
+
+    /* logo marca-d'água */
+    .hero-content::before {
+        width: 330px !important;
+        height: 330px !important;
+
+        left: -75px !important;
+        top: 70px !important;
+
+        opacity: .055 !important;
+    }
+
+    .hero-tag {
+        font-size: 9px !important;
+        letter-spacing: 2.2px !important;
+        margin-bottom: 20px !important;
+    }
+
+    /* título */
+    .hero h1 {
+        width: 100% !important;
+        max-width: 330px !important;
+
+        font-size: 47px !important;
+        line-height: .98 !important;
+        letter-spacing: -1.5px !important;
+
+        margin-bottom: 23px !important;
+    }
+
+    .hero h1::after {
+        width: 35px !important;
+        margin-top: 20px !important;
+    }
+
+    .hero p {
+        font-size: 14px !important;
+        line-height: 1.6 !important;
+    }
+
+    /* cabeçalho */
+    .header {
+        height: 68px !important;
+        padding: 0 16px !important;
+    }
+
+    .logo-area {
+        width: 70px !important;
+    }
+
+    .logo-area img {
+        max-height: 55px !important;
+    }
+
+    .btn-header {
+        padding: 10px 16px !important;
+        font-size: 11px !important;
+    }
+}@media (max-width: 650px) {
+    .hero-content {
+        min-height: 400px !important;
+        padding: 35px 22px 38px !important;
+    }
+
+    .hero-tag {
+        margin-top: 0 !important;
+    }
+}@media (max-width: 650px) {
+
+    /* PROCEDIMENTOS MOBILE */
+
+    .procedimentos {
+        padding-top: 55px !important;
+        padding-bottom: 65px !important;
+    }
+
+    .section-title {
+        margin-bottom: 30px !important;
+    }
+
+    .section-title > span {
+        font-size: 10px !important;
+        letter-spacing: 2.5px !important;
+        margin-bottom: 14px !important;
+    }
+
+    .section-title h2 {
+        font-size: 38px !important;
+        line-height: 1.02 !important;
+        letter-spacing: -1px !important;
+
+        max-width: 350px !important;
+    }
+
+    .procedimentos-grid {
+        gap: 22px !important;
+    }
+
+    .procedimento-card {
+        border-radius: 20px !important;
+        overflow: hidden !important;
+    }
+
+    .procedimento-img {
+        height: 330px !important;
+    }
+
+    .procedimento-img img {
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+
+    .procedimento-content {
+        padding: 22px 20px 25px !important;
+    }
+
+    .procedimento-content h3 {
+        font-size: 27px !important;
+    }
+
+    .procedimento-content p {
+        font-size: 13px !important;
+        line-height: 1.65 !important;
+    }
+}/* AJUSTE FINAL - CONTATO MOBILE */
+@media (max-width: 650px) {
+
+    .contato.contato-novo {
+        padding: 32px 18px 25px !important;
+    }
+
+    .contato-principal h2 {
+        max-width: 330px !important;
+        font-size: 39px !important;
+        line-height: 1.02 !important;
+        letter-spacing: -1px !important;
+        margin-bottom: 18px !important;
+    }
+
+    .contato-principal h2::after {
+        margin-top: 18px !important;
+    }
+
+    .contato-principal > p {
+        font-size: 13px !important;
+        line-height: 1.6 !important;
+        margin-bottom: 18px !important;
+    }
+
+    .contato-botao {
+        min-height: 58px !important;
+        padding: 10px 17px !important;
+    }
+
+    .info-box {
+        padding: 19px 0 !important;
+    }
+}
